@@ -1,5 +1,3 @@
-# Ferrocement, Domes, Catenary Stress-Skin
+# Shelter
 
-Double-catenary stressed-skin ferrocement shells. AeroCement as core. Pure compression geometry.
-
-Geodesic cardboard panels for light shelter. Thin ferrocement tanks on both cascade sides.
+Double-catenary stressed-skin ferrocement. AeroCement core. Pure compression geometry.
